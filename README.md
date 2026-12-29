@@ -1,5 +1,5 @@
 ## Course & Group Details
-- **Section:** BSARIN-1ST-1M (BS AI, 3rd Semester)
+- **Section:** BSARIN-3rd-1M (BS AI, 3rd Semester)
 - **Instructor:** Sir Muzammil Ur Rehman
 - **University:** The Islamia University of Bahawalpur
 
