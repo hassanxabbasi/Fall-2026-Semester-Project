@@ -1,3 +1,16 @@
+## Course & Group Details
+- **Section:** BSARIN-1ST-1M (BS AI, 3rd Semester)
+- **Instructor:** Sir Muzammil Ur Rehman
+- **University:** The Islamia University of Bahawalpur
+
+## Group Members
+1. **Hassan Raza Abbasi** — `F25BARIN1M01353`
+2. **Muhammad Aqib** — `F25BARIN1M01049`
+3. **Abdul Rehman** — `F25BARIN1M01005`
+4. **Muhammad Asad Shahid** — `F25BARIN1M01015`
+5. **Muhammad Raouf** — `F25BARIN1M01009`
+6. **Wasif Tahir** — `F25BARIN1M01025`
+
 # Fall 2026 Semester Project — Text-to-Summarized English Speech
 
 An AI-based Python project that takes document files (**PDF**, **DOCX**, or **TXT**), extracts the text, generates a concise summary, and converts the summarized text into spoken English audio (**MP3**).
